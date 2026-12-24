@@ -78,3 +78,5 @@ def step(state, batch):
 
 if __name__ == "__main__":
     makefun_bars.run(step)
+
+# Revision 2026-12-24: re-ran locally, output verified.
